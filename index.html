@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <!-- ____________BoostStrap___CDN__  -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+
+    <!-- ____________BoostStrap___CDN__ICONS___ -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+
+    <!-- _______________-normalize.css___________ -->
+    <link rel="stylesheet" href="assest/css/normalize.css" />
+
+    <!-- _____________________master.css____________________ -->
+    <link rel="stylesheet" href="assest/css/master.css" />
+
+    <!-- _____________________-local.css_________________ -->
+    <link rel="stylesheet" href="assest/css/local.css" />
+  </head>
+  <body>
+    <!-- https://bootstrapmade.com/demo/SnapFolio/ -->
+    <main class="col-12 d-flex px-md-0">
+      <nav class="col-xl-3" id="navbar">
+        <div>
+          <ul class="col-12 px-0">
+            <li class="col-12">
+              <i class="bi bi-house"></i>
+              <span>home</span>
+            </li>
+            <li class="col-12">
+              <i class="bi bi-person"></i>
+              <span>about</span>
+            </li>
+            <li class="col-12">
+              <i class="bi bi-journal-medical"></i>
+              <span>resume</span>
+            </li>
+            <li class="col-12">
+              <i class="bi bi-images"></i>
+              <span>portfolio</span>
+            </li>
+            <li class="col-12">
+              <i class="bi bi-view-list"></i>
+              <span>services</span>
+            </li>
+            <li class="col-12">
+              <i class="bi bi-menu-button-wide-fill"></i>
+              <span>drowp down</span>
+              <i class="bi bi-chevron-down" id="btnDrowp"></i>
+              <section class="col-10" id="parentDrowp">
+                <div class="col-12">
+                  <ul class="col-11 px-0">
+                    <li class="col-12"><a href="">dropdown -1</a></li>
+                    <li class="col-12"><a href="">dropdown -2</a></li>
+                    <li class="col-12"><a href="">dropdown -3</a></li>
+                    <li class="col-12"><a href="">dropdown -4</a></li>
+                    <li class="col-12"><a href="">dropdown -5</a></li>
+                    <li class="col-12"><a href="">dropdown -6</a></li>
+                    <li class="col-12"><a href="">dropdown -7</a></li>
+                  </ul>
+                </div>
+              </section>
+            </li>
+            <li class="col-12">
+              <i class="bi bi-envelope-arrow-down-fill"></i>
+              <span>contact</span>
+            </li>
+          </ul>
+          <section class="col-11 justify-content-center">
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+            <a href=""><i class="bi bi-twitter"></i></a>
+            <a href=""><i class="bi bi-whatsapp"></i></a>
+          </section>
+        </div>
+      </nav>
+      <!-- =====end==of===nav=== -->
+
+      <section class="col-12 col-xl-9 justify-content-end overflow-hidden">
+        <span id="toggle" class="d-xl-none"><i class="bi bi-list"></i></span>
+        <div class="bg_circle"></div>
+        <div class="bg_circle"></div>
+
+        <!-- =====header_content== -->
+        <div id="header_content" class="col-12 container">
+          <div class="text col-12 col-lg-6">
+            <h3>Snap<span>Folio</span></h3>
+            <h4>Alexander Chen</h4>
+            <span class="col-12 justify-content-center"
+              >i'm a <span>web Designer&Devloper</span></span
+            >
+            <p>
+              Passionate about creating exceptional digital experiences that
+              blend innovative design with functional development. Let's bring
+              your vision to life.
+            </p>
+            <div class="btn">
+              <button class="text-dark">view my work</button>
+              <button>get in touch</button>
+            </div>
+            <a href="" class="remots col-10 align-items-center mt-4">
+              <i
+                class="bi bi-dribbble d-flex justify-content-center align-items-center"
+              ></i>
+              <i
+                class="bi bi-behance mx-3 d-flex justify-content-center align-items-center"
+              ></i>
+              <i
+                class="bi bi-github d-flex justify-content-center align-items-center"
+              ></i>
+              <i
+                class="bi bi-linkedin mx-3 d-flex justify-content-center align-items-center"
+              ></i>
+            </a>
+          </div>
+          <div class="img col-12 col-lg-6 justify-content-center mt-5">
+            <img src="assest/img/IMG_9172.jpg" alt="" />
+          </div>
+        </div>
+
+        <!-- =================About =============== -->
+        <div
+          id="About"
+          class="col-12 d-flex flex-wrap gap-5 py-5 px-xl-4 container"
+        >
+          <section class="col-12 col-lg-5">
+            <figure>
+              <img src="assest/img/IMG_5261.jpeg" alt="" />
+              <span><i class="bi bi-check-circle-fill"></i></span>
+            </figure>
+            <div class="col-12 justify-content-center">
+              <strong class="col-12 text-center">Marcus Thompson</strong>
+              <span>Creative Director & Developer</span>
+            </div>
+            <ul class="col-12 mt-3">
+              <li class="col-10">
+                <a class="col-12 h-100 align-items-center" href=""
+                  ><i class="bi bi-envelope-fill"></i> marcus@example.com</a
+                >
+              </li>
+              <li class="col-10 my-3">
+                <a class="col-12 h-100 align-items-center" href="">
+                  <i class="bi bi-telephone-fill"></i>+1 (555) 123-4567</a
+                >
+              </li>
+              <li class="col-10">
+                <a class="col-12 h-100 align-items-center" href=""
+                  ><i class="bi bi-geo-alt"></i> San Francisco, CA</a
+                >
+              </li>
+            </ul>
+          </section>
+          <section class="col-12 col-lg-6">
+            <span>Get to Know Me</span>
+            <h2>Passionate About Creating Digital Experiences</h2>
+            <p>
+              Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+              accusantium doloremque laudantium, totam rem aperiam, eaque ipsa
+              quae ab illo inventore veritatis et quasi architecto beatae vitae
+              dicta sunt explicabo.
+            </p>
+            <p>
+              Ut enim ad minima veniam, quis nostrum exercitationem ullam
+              corporis suscipit laboriosam, nisi ut aliquid ex ea commodi
+              consequatur.
+            </p>
+            <div class="col-12 cards py-3">
+              <div
+                class="col-12 col-md align-content-center justify-content-center"
+              >
+                <strong class="col-12 text-center text-white">150+</strong>
+                <span>Projects Completed</span>
+              </div>
+              <div
+                class="col-12 col-md align-content-center justify-content-center my-3"
+              >
+                <strong class="col-12 text-center text-white">5+</strong>
+                <span class="col-12 text-center col-12">Years Experience</span>
+              </div>
+              <div
+                class="col-12 col-md align-content-center justify-content-center"
+              >
+                <strong class="col-12 text-center text-white">98%</strong>
+                <span>Client Satisfaction</span>
+              </div>
+            </div>
+
+            <!-- -______Specialization____ -->
+            <div class="col-12 mt-5" id="Specialization">
+              <div class="col-12 col-md-6 px-0">
+                <span class="col-12">Specialization</span>
+                <h3>UI/UX Design & Development</h3>
+
+                <span class="mt-3 col-12">Education</span>
+                <h3>Computer Science, MIT</h3>
+              </div>
+              <div class="col-12 col-md-6 flex-column ps-md-3">
+                <span>Experience Level</span>
+                <h3>Senior Professional</h3>
+
+                <span class="col-12 mt-3">Languages</span>
+                <h3>English, Spanish, French</h3>
+              </div>
+              <button><i class="bi bi-download"></i> download resume</button>
+              <button>lat's talk</button>
+            </div>
+          </section>
+        </div>
+        <!-- ==========qualiti====== -->
+
+        <div
+          id="qualiti"
+          class="ms-xl-5 col-12 py-5 py-lg-0 px-3 px-sm-0 justify-content-center align-items-center"
+        >
+          <section
+            class="col-12 col-sm-5 col-md-4 col-lg-2 justify-content-center"
+          >
+            <i
+              class="bi bi-emoji-smile d-flex justify-content-center align-items-center mt-5"
+            ></i>
+            <strong class="my-2 col-12 text-center">232</strong>
+            <span>happy client</span>
+          </section>
+          <section
+            class="col-12 col-sm-5 col-md-4 col-lg-2 justify-content-center"
+          >
+            <i
+              class="bi bi-journal-richtext d-flex justify-content-center align-items-center mt-5"
+            ></i>
+            <strong class="my-2 col-12 text-center">521</strong>
+            <span>project</span>
+          </section>
+          <section
+            class="col-12 col-sm-5 col-md-4 col-lg-2 justify-content-center"
+          >
+            <i
+              class="bi bi-headset d-flex justify-content-center align-items-center mt-5"
+            ></i>
+            <strong class="my-2 col-12 text-center">1463</strong>
+            <span>hours of support</span>
+          </section>
+          <section
+            class="col-12 col-sm-5 col-md-4 col-lg-2 justify-content-center"
+          >
+            <i
+              class="bi bi-people d-flex justify-content-center align-items-center mt-5"
+            ></i>
+            <strong class="my-2 col-12 text-center">15</strong>
+            <span>hard workers</span>
+          </section>
+        </div>
+        <!-- ===================Skills============ -->
+        <div id="Skills" class="col-12 my-5 justify-content-center">
+          <h2 class="text-white text-center">Skills</h2>
+          <p class="text-white col-12 text-center">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+            consectetur velit
+          </p>
+          <section class="col-12 container row justify-content-center">
+            <div class="col-12 col-lg-5 p-3">
+              <h3 class="text-white">Front-end Development</h3>
+              <section class="col-12 justify-content-between">
+                <h4>HTML/CSS</h4>
+                <span>95%</span>
+                <div class="col-12"></div>
+                <p>
+                  Expert level knowledge of semantic HTML5 and modern CSS3
+                  techniques
+                </p>
+              </section>
+              <section class="col-12 justify-content-between">
+                <h4>JavaScript</h4>
+                <span>85%</span>
+                <div class="col-12"></div>
+                <p>
+                  Strong proficiency in ES6+, DOM manipulation, and modern
+                  frameworks
+                </p>
+              </section>
+              <section class="col-12 justify-content-between">
+                <h4>React</h4>
+                <span>80%</span>
+                <div class="col-12"></div>
+                <p>
+                  Experience with React hooks, state management, and component
+                  architecture
+                </p>
+              </section>
+            </div>
+            <div class="col-12 col-lg-5 p-3">
+              <h3 class="text-white">Back-end Development</h3>
+              <section class="col-12 justify-content-between">
+                <h4>Nod.js</h4>
+                <span>75%</span>
+                <div class="col-12"></div>
+                <p>
+                  Server-side JavaScript development with Express and REST APIs
+                </p>
+              </section>
+              <section class="col-12 justify-content-between">
+                <h4>Python</h4>
+                <span>70%</span>
+                <div class="col-12"></div>
+                <p>Python development with Django and data analysis tools</p>
+              </section>
+              <section class="col-12 justify-content-between">
+                <h4>SQL</h4>
+                <span>65%</span>
+                <div class="col-12"></div>
+                <p>Database design, optimization, and complex queries</p>
+              </section>
+            </div>
+          </section>
+        </div>
+        <!-- =======resume=== -->
+        <div
+          id="resume"
+          class="col-12 text-white container justify-content-center align-content-start"
+        >
+          <h2 class="text-center">Resume</h2>
+          <p class="text-white col-lg-12 container text-center">
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <section
+            class="col-12 col-lg-4 pb-5 justify-content-center align-content-start"
+          >
+            <figure class="mt-4">
+              <img src="assest/img/IMG_5865.jpeg" alt="" />
+            </figure>
+            <section class="px-4 mt-4 text-white justify-content-between">
+              <h3 class="col-lg-10">Professional Summary</h3>
+              <p class="py-3">
+                Driven software architect with expertise in developing scalable,
+                high-performance enterprise solutions. Passionate about
+                leveraging cutting-edge technologies to solve complex business
+                challenges.
+              </p>
+              <h3 class="col-lg-11">Contact Information</h3>
+              <span class="mt-3 col-12"
+                ><i class="bi bi-geo-alt me-2"></i> 742 Evergreen Terrace,
+                Springfield, MA 02101</span
+              >
+              <span class="my-4 col-12"
+                ><i class="bi bi-envelope me-2"></i> contact@example.com</span
+              >
+              <span class="col-12"
+                ><i class="bi bi-phone me-2"></i> +1 (555) 123-4567</span
+              >
+              <span class="mt-4 col-12"
+                ><i class="bi bi-linkedin me-2"></i>
+                inkedin.com/in/example</span
+              >
+              <h3 class="my-4 col-12">Technical Skills</h3>
+              <h4>Web Development</h4>
+              <span>95%</span>
+              <div class="col-12 mb-4"></div>
+              <h4>UI/UX Design</h4>
+              <span>85%</span>
+              <div class="col-12 mb-4"></div>
+              <h4>Cloud Architecture</h4>
+              <span>90%</span>
+              <div class="col-12 mb-4"></div>
+              <h4>Cloud Architecture</h4>
+              <span>80%</span>
+              <div class="col-12"></div>
+            </section>
+          </section>
+          <div class="col-12 col-lg-7 text-white ps-lg-4 mt-3 mt-lg-0">
+            <section class="align-content-start">
+              <h3>
+                <i class="bi bi-briefcase me-2"></i>Professional Experience
+              </h3>
+              <div class="ps-4 mt-3">
+                <h5>Senior Software Architect</h5>
+                <strong class="col-12 mb-2">2022 - Present</strong>
+                <span
+                  ><i class="bi bi-building me-2"></i>Tech Innovations
+                  Inc.</span
+                >
+                <ul class="ps-3 mt-4">
+                  <li class="mb-2">
+                    Lead the architectural design and implementation of
+                    enterprise-scale applications
+                  </li>
+                  <li>
+                    Mentor team of 12 developers and establish technical best
+                    practices
+                  </li>
+                  <li class="my-2">
+                    Drive adoption of microservices architecture and
+                    cloud-native solutions
+                  </li>
+                  <li>
+                    Reduce system downtime by 75% through improved architecture
+                    and monitoring
+                  </li>
+                </ul>
+              </div>
+              <div class="ps-4 mt-4">
+                <h5>Lead Developer</h5>
+                <strong class="col-12 mb-2">2019 - 2022</strong>
+                <span
+                  ><i class="bi bi-building me-2"></i>Digital Solutions
+                  Corp.</span
+                >
+                <ul class="ps-3 mt-4">
+                  <li class="mb-2">
+                    Spearheaded development of company's flagship product
+                    reaching 1M+ users
+                  </li>
+                  <li>
+                    Implemented CI/CD pipeline reducing deployment time by 60%
+                  </li>
+                  <li class="my-2">
+                    Managed team of 8 developers across multiple projects
+                  </li>
+                  <li>Increased code test coverage from 45% to 90%</li>
+                </ul>
+              </div>
+            </section>
+            <section class="mt-5">
+              <h3><i class="bi bi-mortarboard me-2"></i>Education</h3>
+              <div class="ps-4 mt-3">
+                <h5>Master of Science in Computer Science</h5>
+                <strong class="col-12 mb-2">2017 - 2019</strong>
+                <span
+                  ><i class="bi bi-building me-2"></i> Stanford University</span
+                >
+                <p class="mt-3">
+                  Specialized in Artificial Intelligence and Machine Learning.
+                  Graduated with honors.
+                </p>
+              </div>
+              <div class="ps-4 mt-4">
+                <h5>Bachelor of Science in Software Engineering</h5>
+                <strong class="col-12 mb-2">2013 - 2017</strong>
+                <span><i class="bi bi-building me-2"></i> MIT</span>
+                <p class="mt-4 col-12">
+                  Dean's List all semesters. Led university's coding club.
+                </p>
+              </div>
+            </section>
+            <section class="mt-5">
+              <h3><i class="bi bi-award me-2"></i>Certifications</h3>
+              <div class="ps-4 mt-3">
+                <h5>AWS Certified Solutions Architect - Professional</h5>
+                <strong class="col-12 mb-2">2023</strong>
+              </div>
+              <div class="ps-4 mt-4">
+                <h5>Google Cloud Professional Architect</h5>
+                <strong class="col-12 mb-2">2022</strong>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- _______________________Portfolio____ -->
+        <div
+          id="Portfolio"
+          class="col-12 py-3 my-5 justify-content-center text-white container"
+        >
+          <h2 class="text-center">Portfolio</h2>
+          <p class="text-white col-lg-12 container text-center">
+            Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex
+            aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos
+            quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia
+            fugiat sit in iste officiis commodi quidem hic quas.
+          </p>
+          <section
+            class="row col-12 justify-content-center gap-lg-4 justify-content-start"
+          >
+            <ul
+              class="col-12 col-lg-3 gap-md-2 p-4 gap-2 justify-content-center align-content-start"
+            >
+              <li class="py-1 px-2 text-center col-md col-lg-12">
+                all project
+              </li>
+              <li class="py-1 px-2 text-center col-md col-lg-12">
+                photography
+              </li>
+              <li class="py-1 px-2 text-center col-md col-lg-12">design</li>
+              <li class="py-1 px-2 text-center col-md col-lg-12">automotive</li>
+              <li class="py-1 px-2 text-center col-md col-lg-12">nature</li>
+            </ul>
+            <div
+              class="col-12 col-lg-8 Portfolio_cards px-0 justify-content-between"
+            >
+              <figure class="col-12 col-md-6">
+                <img src="assest/img/portfolio-2.webp" alt="" />
+                <div class="align-content-center ps-4">
+                  <span class="col-12">Photography</span>
+                  <h4 class="col-12">Capturing Moments</h4>
+                  <i class="bi bi-plus-circle"></i>
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </div>
+              </figure>
+              <figure class="col-12 col-md-6">
+                <img src="assest/img/portfolio-5.webp" alt="" />
+                <div class="align-content-center ps-4">
+                  <span>Web Design</span>
+                  <h4 class="col-12">Woodcraft Design</h4>
+                  <i class="bi bi-plus-circle"></i>
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </div>
+              </figure>
+              <figure class="col-12 col-md-6">
+                <img src="assest/img/portfolio-6.webp" alt="" />
+                <div class="align-content-center ps-4">
+                  <span>Automotive</span>
+                  <h4 class="col-12">Classic Beauty</h4>
+                  <i class="bi bi-plus-circle"></i>
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </div>
+              </figure>
+              <figure class="col-12 col-md-6">
+                <img src="assest/img/portfolio-portrait-1.webp" alt="" />
+                <div class="align-content-center ps-4">
+                  <span>Nature</span>
+                  <h4 class="col-12">Natural Growth</h4>
+                  <i class="bi bi-plus-circle"></i>
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </div>
+              </figure>
+              <figure class="col-12 col-md-6">
+                <img src="assest/img/portfolio-portrait-2.webp" alt="" />
+                <div class="align-content-center ps-4">
+                  <span class="col-12">Photography</span>
+                  <h4 class="col-12">Urban Stories</h4>
+                  <i class="bi bi-plus-circle"></i>
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </div>
+              </figure>
+              <figure class="col-12 col-md-6">
+                <img src="assest/img/portfolio-portrait-4.webp" alt="" />
+                <div class="align-content-center ps-4">
+                  <span class="col-12">Web Design</span>
+                  <h4 class="col-12">Digital Experience</h4>
+                  <i class="bi bi-plus-circle"></i>
+                  <i class="bi bi-arrow-right-circle-fill"></i>
+                </div>
+              </figure>
+            </div>
+          </section>
+        </div>
+
+        <!-- =========services======= -->
+        <div id="services" class="col-12 my-5 justify-content-center text-white container">
+          <h2 class="text-center">Services</h2>
+          <p class="text-white col-12 text-center">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+            consectetur velit
+          </p>
+          <section class="row align-items-center col-12 column-gap-lg-5 column-gap-xl-0 justify-content-center">
+            <h2 class="mb-5 col-12 col-lg-7 ps-xl-5 col-xl-8">Innovative business <br> performance solutions</h2>
+            <div class="tbtn ps-3 col-12 col-lg-4 col-xl-4">
+              <p>We integrate forward-thinking strategies, creative approaches, and state-of-the-art technologies to deliver exceptional 
+              customer experiences that drive growth and engage target markets.</p>
+              <button class="btn-overlay bg-white text-black px-4 py-2 mt-2 rounded-2 position-relative overflow-hidden">
+             <span class="content position-relative z-1">
+              view all services <i class="bi bi-arrow-right ms-2"></i>
+             </span>
+             <span class="overlay position-absolute top-0 start-0 w-100 h-100 bg-white"></span>
+             </button>
+              </button>
+            </div>
+            <div class="box col-12 text-white mt-5 gap-4 container justify-content-center">
+              <article class="col-12 py-4 px-5 position-relative">
+                <i class="bi bi-palette rounded-2 d-flex justify-content-center align-items-center"></i>
+                <h2 class="col-12 my-4">Creative <br> branding</h2>
+                <p>Nulla facilisi. Maecenas eget magna neque. Suspendisse potenti. Curabitur eleifend nisi non magna vulputate, vel condimentum libero tempus. Proin consectetur feugiat diam.</p>
+                <button class="bg-white text-black position-absolute top-0  rounded-circle justify-content-center align-items-center d-flex"><i class="bi bi-arrow-up-right"></i></button>
+              </article>
+              <article class="col-12 py-4 px-5 position-relative">
+                <i class="bi bi-gem rounded-2 d-flex justify-content-center align-items-center"></i>
+                <h2 class="col-12 my-4">Design <br> system</h2>
+                <p>Praesent euismod varius tellus, vel bibendum nunc interdum at. Donec vehicula diam vel metus venenatis convallis. Aliquam erat volutpat. Etiam viverra magna sit amet.</p>
+                <button class="bg-white text-black position-absolute top-0  rounded-circle justify-content-center align-items-center d-flex"><i class="bi bi-arrow-up-right"></i></button>
+              </article>
+              <article class="col-12 py-4 px-5 position-relative">
+                <i class="bi bi-megaphone rounded-2 d-flex justify-content-center align-items-center"></i>
+                <h2 class="col-12 my-4">Markiting <br> strategies</h2>
+                <p>Vivamus tempor velit id magna dictum, sed fermentum nisi faucibus. Integer nec pretium sapien. Fusce tincidunt ligula et purus consequat, ac pellentesque nulla eleifend.</p>
+                <button class="bg-white text-black position-absolute top-0  rounded-circle justify-content-center align-items-center d-flex"><i class="bi bi-arrow-up-right"></i></button>
+              </article>
+              <article class="col-12 py-4 px-5 position-relative">
+                <i class="bi bi-code rounded-2 d-flex justify-content-center align-items-center"></i>
+                <h2 class="col-12 my-4">Digital <br> platform</h2>
+                <p>Cras fermentum odio eu feugiat malesuada. Vestibulum ante ipsum primis in faucibus orci luctus et accumsan cursus. Morbi placerat nulla vel nunc viverra accumsan</p>
+                <button class="bg-white text-black position-absolute top-0  rounded-circle justify-content-center align-items-center d-flex"><i class="bi bi-arrow-up-right"></i></button>
+              </article>
+              <article class="col-12 py-4 px-5 position-relative">
+                <i class="bi bi-graph-up rounded-2 d-flex justify-content-center align-items-center"></i>
+                <h2 class="col-12 my-4">Growth <br> acceleration</h2>
+                <p>Aenean vel augue vel nisi bibendum posuere. Phasellus in lacus quis urna sodales dignissim. Duis aliquam libero eget risus facilisis. Quisque eget libero vel nisl fringilla.</p>
+                <button class="bg-white text-black position-absolute top-0  rounded-circle justify-content-center align-items-center d-flex"><i class="bi bi-arrow-up-right"></i></button>
+              </article>
+              <article class="col-12 py-4 px-5 position-relative">
+                <i class="bi bi-camera rounded-2 d-flex justify-content-center align-items-center"></i>
+                <h2 class="col-12 my-4">Media <br> solutions</h2>
+                <p>Etiam efficitur lacus in diam finibus, nec ultrices est sagittis. Maecenas elementum magna sed risus faucibus, nec commodo purus facilisis. Vestibulum accumsan magna.</p>
+                <button class="bg-white text-black position-absolute top-0  rounded-circle justify-content-center align-items-center d-flex"><i class="bi bi-arrow-up-right"></i></button>
+              </article>
+            </div>
+          </section>
+        </div>
+
+
+        <!-- =======Testimonials=== -->
+
+        <div id="Testimonials" class="col-12 justify-content-center align-content-start text-white my-5">
+            <h2 class="text-center mt-5 ">Testimonials</h2>
+          <p class="text-white col-12 container text-center">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+          </p>
+          <section class="row container justify-content-between gap-5 gap-md-3 pb-5 gap-xl-0 col-12">
+            <article class="col-12 p-4 align-content-start rounded-4">
+              <i class="bi bi-quote d-flex justify-content-center align-items-center"></i>
+              <p class="mt-4 pb-2">Implementing innovative strategies has revolutionized our approach to market challenges and competitive positioning.</p>
+              <div class="mt-4">
+                <img src="assest/img/person-f-7.webp" class="me-3" alt="">
+                 <div class="d-flex flex-column">
+                 <strong>Rachel Bennett</strong>
+                  <span class="text-secondary">Strategy Director</span>
+                </div>
+                </div>
+            </article>
+            <article class="col-12 p-4 mt-md-4 my-xl-5 align-content-start rounded-4">
+              <i class="bi bi-quote d-flex justify-content-center align-items-center"></i>
+              <p class="mt-4">Exceptional service delivery and innovative solutions have transformed our business operations, leading to remarkable growth and enhanced customer satisfaction across all touchpoints.</p>
+              <div class="mt-4">
+                <img src="assest/img/person-m-13.webp" class="me-3" alt="">
+                 <div class="d-flex flex-column">
+                 <strong>Daniel Morgan</strong>
+                  <span class="text-secondary">Chief Innovation Officer</span>
+                </div>
+                </div>
+            </article>
+            <article class="col-12 p-4 mt-md-3 mt-xl-3 align-content-start rounded-4">
+              <i class="bi bi-quote d-flex justify-content-center align-items-center"></i>
+              <p class="mt-4 pe-2">Strategic partnership has enabled seamless digital transformation and operational excellence.</p>
+              <div class="mt-4">
+                <img src="assest/img/person-f-8.webp" class="me-3" alt="">
+                 <div class="d-flex flex-column">
+                 <strong>Emma Thompson</strong>
+                  <span class="text-secondary">Digital Lead</span>
+                </div>
+                </div>
+            </article>
+            <article class="col-12 p-4 mt-md-5 mt-xl-3 align-content-start rounded-4">
+              <i class="bi bi-quote d-flex justify-content-center align-items-center"></i>
+              <p class="mt-4">Professional expertise and dedication have significantly improved our project delivery timelines and quality metrics.</p>
+              <div class="mt-4">
+                <img src="assest/img/person-m-7.webp" class="me-3" alt="">
+                 <div class="d-flex flex-column">
+                 <strong>Christopher Lee</strong>
+                  <span class="text-secondary">Technical Director</span>
+                </div>
+                </div>
+            </article>
+            <article class="col-12 p-4 mt-md-3 mt-xl-5 align-content-start rounded-4">
+              <i class="bi bi-quote d-flex justify-content-center align-items-center"></i>
+              <p class="mt-4">Collaborative approach and industry expertise have revolutionized our product development cycle, resulting in faster time-to-market and increased customer engagement levels.</p>
+              <div class="mt-4">
+                <img src="assest/img/person-f-9.webp" class="me-3" alt="">
+                 <div class="d-flex flex-column">
+                 <strong>Olivia Carter</strong>
+                  <span class="text-secondary">Product Manager</span>
+                </div>
+                </div>
+            </article>
+            <article class="col-12 p-4 mt-md-5 mt-xl-3 align-content-start rounded-4">
+              <i class="bi bi-quote d-flex justify-content-center align-items-center"></i>
+              <p class="mt-4">Innovative approach to user experience design has significantly enhanced our platform's engagement metrics and customer retention rates.</p>
+              <div class="mt-4">
+                <img src="assest/img/person-m-8.webp" class="me-3" alt="">
+                 <div class="d-flex flex-column">
+                 <strong>Nathan Brooks</strong>
+                  <span class="text-secondary">UX Director</span>
+                </div>
+                </div>
+            </article>
+          </section>
+        </div>
+
+        <!-- =====Contact==== -->
+         <footer id="Contact" class="col-12 justify-content-center container">
+            <h2 class="text-center mt-5 text-white ">Contact</h2>
+          <p class="text-white col-12 container text-center">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+          </p>
+          <section class="row col-12 justify-content-between gap-4 container  gap-lg-0">
+           <div class="col-12 bg-white p-4 p-lg-5 rounded-4">
+            <h2>Contact Info</h2>
+            <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+            <div class="col-12">
+              <i class="bi bi-geo-alt me-3 mt-2 justify-content-center align-items-center d-flex"></i>
+              <strong>Our Location <br>
+                <span>A108 Adam Street <br> New York, NY 535022</span>
+              </strong>
+            </div>
+            <div class="col-12 my-4">
+              <i class="bi bi-telephone me-3 mt-2 justify-content-center align-items-center d-flex"></i>
+              <strong>Phone Number<br>
+                <span>+1 5589 55488 55<br> +1 6678 254445 41</span>
+              </strong>
+            </div>
+            <div class="col-12">
+              <i class="bi bi-envelope me-3 mt-2 justify-content-center align-items-center d-flex"></i>
+              <strong>Email Address<br>
+                <span>info@example.com<br>contact@example.com</span>
+              </strong>
+            </div>
+           </div>
+           <div class="col-12 p-4 p-lg-5 rounded-4 justify-content-center align-content-start">
+            <h2 class="text-white">Get In Touch</h2>
+            <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+            <form class="col-12 mt-3">
+                <input type="text" placeholder="Your Name" class="col-12 mb-4 mb-md-0 rounded-2" >
+                <input type="text" placeholder="Your Email" class="col-12 rounded-2" >
+                <input type="text" placeholder="Subject" class="col-12 my-4 rounded-2" >
+                <textarea  placeholder="Message" class="col-12 rounded-2"></textarea>
+              </form>
+              <button class="bg-white py-3 px-4 mt-4 rounded-5">Send Message</button>
+           </div>
+          </section>
+          <div class="col-12 py-5 mt-5 border-top border-secondary justify-content-center text-white">
+              <span class="col-12 text-center mb-2">&copy;Copyright iPortfolio All Rights Reserved</span>
+              <span>Designed by Akhgar</span>
+          </div>
+         </footer>
+      </section>
+      <!-- _______________End__OF__wraper____ -->
+    </main>
+  </body>
+  <script src="assest/js/App.js"></script>
+</html>
